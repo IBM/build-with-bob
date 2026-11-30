@@ -4,7 +4,7 @@
   <section class="creator-single-hero">
     <div class="content-wrapper">
       <nav class="breadcrumb-nav" aria-label="Breadcrumb">
-        <a href="{{ "/" | relURL }}" class="breadcrumb-link">Home</a>
+        <a href="{{ site.Home.RelPermalink }}" class="breadcrumb-link">Home</a>
         <span class="breadcrumb-sep">/</span>
         <a href="{{ "creators/" | relURL }}" class="breadcrumb-link">Creators</a>
         <span class="breadcrumb-sep">/</span>
@@ -76,7 +76,7 @@
 
         <div class="creator-nav-back mt-6">
           <a href="{{ "creators/" | relURL }}" class="btn btn-outline">&larr; Back to All Creators</a>
-          <a href="{{ "/" | relURL }}#creators" class="btn btn-primary">Watch Videos on Homepage &rarr;</a>
+          <a href="{{ site.Home.RelPermalink }}#creators" class="btn btn-primary">Watch Videos on Homepage &rarr;</a>
         </div>
       </div>
     </div>

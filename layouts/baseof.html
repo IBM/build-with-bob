@@ -26,16 +26,16 @@
 
   <header class="site-header">
     <div class="content-wrapper header-inner">
-      <a href="{{ "/" | relURL }}" class="brand-logo" aria-label="IBM Build with Bob">
+      <a href="{{ site.Home.RelPermalink }}" class="brand-logo" aria-label="IBM Build with Bob">
         <span class="ibm-prefix">IBM</span>
         <span class="brand-title">Build with <strong>Bob</strong></span>
       </a>
 
       <nav class="site-nav" aria-label="Main Navigation">
-        <a href="{{ "/" | relURL }}#projects" class="nav-link">Projects</a>
+        <a href="{{ site.Home.RelPermalink }}#projects" class="nav-link">Projects</a>
         <a href="{{ "creators/" | relURL }}" class="nav-link">Creators</a>
-        <a href="{{ "/" | relURL }}#community" class="nav-link">Community</a>
-        <a href="{{ "/" | relURL }}#journey" class="nav-link">Learn</a>
+        <a href="{{ site.Home.RelPermalink }}#community" class="nav-link">Community</a>
+        <a href="{{ site.Home.RelPermalink }}#journey" class="nav-link">Learn</a>
         <a href="https://bob.ibm.com" target="_blank" rel="noopener noreferrer" class="nav-link">Try Bob</a>
       </nav>
 
@@ -57,10 +57,10 @@
         <span class="footer-title">Build with <strong>Bob</strong></span>
       </div>
       <nav class="footer-nav" aria-label="Footer Navigation">
-        <a href="{{ "/" | relURL }}#projects" class="footer-link">Projects</a>
+        <a href="{{ site.Home.RelPermalink }}#projects" class="footer-link">Projects</a>
         <a href="{{ "creators/" | relURL }}" class="footer-link">Creators</a>
-        <a href="{{ "/" | relURL }}#community" class="footer-link">Community</a>
-        <a href="{{ "/" | relURL }}#journey" class="footer-link">Learn</a>
+        <a href="{{ site.Home.RelPermalink }}#community" class="footer-link">Community</a>
+        <a href="{{ site.Home.RelPermalink }}#journey" class="footer-link">Learn</a>
         <a href="https://bob.ibm.com" target="_blank" rel="noopener noreferrer" class="footer-link">Try Bob</a>
       </nav>
     </div>

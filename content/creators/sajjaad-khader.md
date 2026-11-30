@@ -24,7 +24,7 @@ Sajjaad Khader is a software engineer, tech educator, and content creator who he
 > **Build by Sajjaad Khader**
 > Modernizing legacy COBOL mainframe systems to cloud-native Python microservices using IBM Bob.
 
-[**Watch Build Walkthrough →**](/videos/sajjad_khader.mp4)
+[**Watch Build Walkthrough →**](../../videos/sajjad_khader.mp4)
 
 ---
 
