@@ -24,7 +24,7 @@ Andrew Codesmith is a software engineer and content creator sharing insights on 
 > **Build by Andrew Codesmith**
 > Modernizing legacy COBOL applications into maintainable, modern code with IBM Bob.
 
-[**Watch Build Walkthrough →**](../../videos/andrew-codesmith-walkthrough.mp4)
+[**Watch Build Walkthrough →**](/videos/andrew-codesmith-walkthrough.mp4)
 
 ---
 
